@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherSphere - Interactive Weather Dashboard</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="weather-container">
+        <h1 style="text-align: center; margin-bottom: 20px; font-size: 32px; font-weight: 600;">WeatherSphere</h1>
+
+        <div class="search-container">
+            <input type="text" id="city-input" placeholder="Enter city name...">
+            <button id="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="loading">
+            <div class="loading-spinner"></div>
+            <p>Fetching weather data...</p>
+        </div>
+
+        <div class="error-message" id="error-message">
+            <i class="fas fa-exclamation-circle"></i>
+            <span id="error-text">City not found. Please try another location.</span>
+        </div>
+
+        <div class="weather-display" id="weather-display">
+            <div class="current-weather">
+                <div class="location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span id="location">New York, US</span>
+                </div>
+                <div class="date" id="date">Monday, June 5, 2023</div>
+
+                <div class="weather-icon">
+                    <img src="https://cdn-icons-png.flaticon.com/512/869/869869.png" alt="Sunny" id="weather-icon">
+                </div>
+
+                <div class="temp" id="temp">24</div>
+                <div class="description" id="description">Sunny</div>
+            </div>
+
+            <div class="details">
+                <div class="detail-item">
+                    <i class="fas fa-temperature-low"></i>
+                    <div class="label">Feels Like</div>
+                    <div class="value" id="feels-like">25°C</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div class="label">Humidity</div>
+                    <div class="value" id="humidity">65%</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-wind"></i>
+                    <div class="label">Wind Speed</div>
+                    <div class="value" id="wind-speed">12 km/h</div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-compress-arrows-alt"></i>
+                    <div class="label">Pressure</div>
+                    <div class="value" id="pressure">1012 hPa</div>
+                </div>
+            </div>
+
+            <div class="advice-container">
+                <div class="advice-title">
+                    <i class="fas fa-lightbulb"></i> Weather Advice
+                </div>
+                <div class="advice-text" id="advice-text">
+                    It's a beautiful day outside! Perfect for outdoor activities. Don't forget to stay hydrated.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- External JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
